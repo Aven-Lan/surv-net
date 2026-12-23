@@ -1,0 +1,2182 @@
+[
+ {
+  "id": 1,
+  "name": "亚马孙平原",
+  "climate": "热带雨林",
+  "shape": "plain",
+  "elev_min": 40,
+  "elev_max": 140,
+  "temp0": 26,
+  "precip": {
+   "coast": 2800,
+   "min": 2400,
+   "decay_km": 5
+  },
+  "erode": 0.15,
+  "force_biome": null,
+  "difficulty": 5,
+  "cliff": 0,
+  "smooth": 0.7,
+  "lat": 3,
+  "regime": "trade",
+  "month": 7,
+  "wind_speed": 2.5,
+  "local_wind": null,
+  "geo": {
+   "rock": "冲积层",
+   "hazard": 0.6
+  },
+  "weather_hazards": [
+   "暴雨",
+   "雷暴",
+   "洪水"
+  ],
+  "season": "全年多雨",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "冲积土/砖红壤",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 3,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 3,
+   "food": 3,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "美洲豹",
+    3,
+    "any"
+   ]
+  ],
+  "fauna_rate": 0.9
+ },
+ {
+  "id": 2,
+  "name": "爪哇岛山脉",
+  "climate": "热带山地",
+  "shape": "volcano",
+  "elev_min": 200,
+  "elev_max": 3400,
+  "temp0": 26,
+  "precip": {
+   "coast": 3000,
+   "min": 2000,
+   "decay_km": 4
+  },
+  "erode": 0.45,
+  "force_biome": null,
+  "difficulty": 4,
+  "cliff": 0.6,
+  "smooth": 0.3,
+  "lat": -7,
+  "regime": "australia",
+  "month": 1,
+  "wind_speed": 3.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "火山碎屑/火山灰",
+   "hazard": 1.3
+  },
+  "weather_hazards": [
+   "暴雨",
+   "雷暴",
+   "火山灰"
+  ],
+  "season": "干湿季",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "火山灰土",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 1,
+   "road": 1,
+   "signal": 1
+  },
+  "resources": {
+   "water": 3,
+   "food": 2,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "豹",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.35
+ },
+ {
+  "id": 3,
+  "name": "秦岭北坡",
+  "climate": "暖温带半湿润",
+  "shape": "mountain",
+  "elev_min": 400,
+  "elev_max": 3700,
+  "temp0": 14,
+  "precip": {
+   "coast": 950,
+   "min": 600,
+   "decay_km": 4
+  },
+  "erode": 0.4,
+  "force_biome": null,
+  "difficulty": 3,
+  "cliff": 0.8,
+  "smooth": 0.4,
+  "lat": 34,
+  "regime": "eastasia",
+  "month": 7,
+  "wind_speed": 2.5,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "花岗岩/变质岩",
+   "hazard": 0.6
+  },
+  "weather_hazards": [
+   "暴雨",
+   "寒潮",
+   "雷暴"
+  ],
+  "season": "四季·夏雨",
+  "snowline_m": 3400,
+  "permafrost": false,
+  "soil": "褐土/棕壤",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 1,
+   "road": 1,
+   "signal": 1
+  },
+  "resources": {
+   "water": 2,
+   "food": 2,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "豹",
+    3,
+    "night"
+   ],
+   [
+    "亚洲黑熊",
+    3,
+    "day"
+   ]
+  ],
+  "fauna_rate": 0.35
+ },
+ {
+  "id": 4,
+  "name": "湘西野山",
+  "climate": "亚热带季风",
+  "shape": "karst",
+  "elev_min": 200,
+  "elev_max": 1200,
+  "temp0": 17,
+  "precip": {
+   "coast": 1800,
+   "min": 1200,
+   "decay_km": 4
+  },
+  "erode": 0.3,
+  "force_biome": null,
+  "difficulty": 3,
+  "cliff": 0.5,
+  "smooth": 0.45,
+  "lat": 28,
+  "regime": "eastasia",
+  "month": 7,
+  "wind_speed": 2.5,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "石灰岩喀斯特",
+   "hazard": 0.9
+  },
+  "weather_hazards": [
+   "暴雨",
+   "雷暴",
+   "山洪"
+  ],
+  "season": "春夏多雨",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "红壤/黄壤",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 3,
+   "food": 2,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "亚洲黑熊",
+    3,
+    "day"
+   ],
+   [
+    "豹",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.35
+ },
+ {
+  "id": 5,
+  "name": "哀牢山",
+  "climate": "亚热带山地",
+  "shape": "mountain",
+  "elev_min": 500,
+  "elev_max": 3100,
+  "temp0": 20,
+  "precip": {
+   "coast": 1800,
+   "min": 1200,
+   "decay_km": 4
+  },
+  "erode": 0.5,
+  "force_biome": null,
+  "difficulty": 4,
+  "cliff": 0.9,
+  "smooth": 0.35,
+  "lat": 24,
+  "regime": "seasia",
+  "month": 7,
+  "wind_speed": 2.5,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "变质岩/片麻岩",
+   "hazard": 0.9
+  },
+  "weather_hazards": [
+   "暴雨",
+   "雷暴",
+   "浓雾"
+  ],
+  "season": "干湿季",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "红壤/黄壤",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 3,
+   "food": 2,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "亚洲黑熊",
+    3,
+    "day"
+   ],
+   [
+    "豹",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.4
+ },
+ {
+  "id": 6,
+  "name": "贵州西部山区",
+  "climate": "亚热带高原",
+  "shape": "karst",
+  "elev_min": 1000,
+  "elev_max": 2800,
+  "temp0": 15,
+  "precip": {
+   "coast": 1400,
+   "min": 1000,
+   "decay_km": 4
+  },
+  "erode": 0.3,
+  "force_biome": null,
+  "difficulty": 4,
+  "cliff": 0.85,
+  "smooth": 0.4,
+  "lat": 27,
+  "regime": "eastasia",
+  "month": 7,
+  "wind_speed": 2.5,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "石灰岩喀斯特",
+   "hazard": 1.2
+  },
+  "weather_hazards": [
+   "暴雨",
+   "雷暴",
+   "凝冻",
+   "浓雾"
+  ],
+  "season": "冬湿冷",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "石灰土",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 1,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 1,
+   "road": 1,
+   "signal": 1
+  },
+  "resources": {
+   "water": 2,
+   "food": 1,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "亚洲黑熊",
+    3,
+    "day"
+   ]
+  ],
+  "fauna_rate": 0.3
+ },
+ {
+  "id": 7,
+  "name": "丹东本溪野山",
+  "climate": "温带湿润季风",
+  "shape": "hill",
+  "elev_min": 100,
+  "elev_max": 1300,
+  "temp0": 9,
+  "precip": {
+   "coast": 1000,
+   "min": 700,
+   "decay_km": 4
+  },
+  "erode": 0.2,
+  "force_biome": null,
+  "difficulty": 3,
+  "cliff": 0.5,
+  "smooth": 0.55,
+  "lat": 40,
+  "regime": "eastasia",
+  "month": 7,
+  "wind_speed": 3.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "花岗岩/片麻岩",
+   "hazard": 0.6
+  },
+  "weather_hazards": [
+   "暴雨",
+   "暴雪",
+   "寒潮",
+   "雷暴"
+  ],
+  "season": "四季",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "棕壤",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 1,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 1,
+   "road": 1,
+   "signal": 1
+  },
+  "resources": {
+   "water": 2,
+   "food": 2,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "东北虎",
+    3,
+    "any"
+   ],
+   [
+    "亚洲黑熊",
+    3,
+    "day"
+   ]
+  ],
+  "fauna_rate": 0.35
+ },
+ {
+  "id": 8,
+  "name": "马更些山脉",
+  "climate": "亚寒带大陆",
+  "shape": "glacier",
+  "elev_min": 500,
+  "elev_max": 2700,
+  "temp0": -2,
+  "precip": {
+   "coast": 450,
+   "min": 250,
+   "decay_km": 4
+  },
+  "erode": 0.5,
+  "force_biome": null,
+  "difficulty": 5,
+  "cliff": 0.7,
+  "smooth": 0.3,
+  "lat": 63,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 4.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "沉积岩/冻土",
+   "hazard": 0.9
+  },
+  "weather_hazards": [
+   "暴雪",
+   "寒潮",
+   "极寒"
+  ],
+  "season": "冬季极寒",
+  "snowline_m": 1000,
+  "permafrost": true,
+  "soil": "冻土/石质",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 1,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 1,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "灰熊",
+    3,
+    "day"
+   ],
+   [
+    "狼",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.4
+ },
+ {
+  "id": 9,
+  "name": "塞米恩山脉",
+  "climate": "热带高原",
+  "shape": "plateau",
+  "elev_min": 1800,
+  "elev_max": 4500,
+  "temp0": 14,
+  "precip": {
+   "coast": 1300,
+   "min": 800,
+   "decay_km": 4
+  },
+  "erode": 0.3,
+  "force_biome": null,
+  "difficulty": 4,
+  "cliff": 0.95,
+  "smooth": 0.4,
+  "lat": 13,
+  "regime": "southasia",
+  "month": 7,
+  "wind_speed": 3.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "玄武岩",
+   "hazard": 0.8
+  },
+  "weather_hazards": [
+   "雷暴",
+   "暴雨",
+   "冰雹"
+  ],
+  "season": "干湿季",
+  "snowline_m": 4000,
+  "permafrost": false,
+  "soil": "玄武岩土",
+  "hypoxia": "轻",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 1,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "鬣狗",
+    3,
+    "night"
+   ],
+   [
+    "狼",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.35
+ },
+ {
+  "id": 10,
+  "name": "塔斯马尼亚",
+  "climate": "温带海洋",
+  "shape": "mountain",
+  "elev_min": 0,
+  "elev_max": 1600,
+  "temp0": 9,
+  "precip": {
+   "coast": 2500,
+   "min": 600,
+   "decay_km": 3
+  },
+  "erode": 0.4,
+  "force_biome": null,
+  "difficulty": 4,
+  "cliff": 0.6,
+  "smooth": 0.45,
+  "lat": -42,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 7.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "花岗岩/沉积岩",
+   "hazard": 0.7
+  },
+  "weather_hazards": [
+   "暴雨",
+   "强风",
+   "雷暴"
+  ],
+  "season": "西湿东干",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "灰壤",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 3,
+   "food": 2,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "袋獾",
+    2,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.2
+ },
+ {
+  "id": 11,
+  "name": "阿尔卑斯中段",
+  "climate": "高山",
+  "shape": "glacier",
+  "elev_min": 600,
+  "elev_max": 4600,
+  "temp0": 10,
+  "precip": {
+   "coast": 1600,
+   "min": 1000,
+   "decay_km": 4
+  },
+  "erode": 0.6,
+  "force_biome": null,
+  "difficulty": 5,
+  "cliff": 0.85,
+  "smooth": 0.3,
+  "lat": 46,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 3.5,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "石灰岩/片岩",
+   "hazard": 1.0
+  },
+  "weather_hazards": [
+   "雪崩",
+   "暴雪",
+   "雷暴",
+   "强风"
+  ],
+  "season": "冬雪夏融",
+  "snowline_m": 2900,
+  "permafrost": false,
+  "soil": "石灰土/高山土",
+  "hypoxia": "轻",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 1,
+   "road": 1,
+   "signal": 1
+  },
+  "resources": {
+   "water": 2,
+   "food": 1,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "棕熊",
+    3,
+    "day"
+   ],
+   [
+    "狼",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.18
+ },
+ {
+  "id": 12,
+  "name": "普纳—阿塔卡马",
+  "climate": "高山荒漠",
+  "shape": "plateau",
+  "elev_min": 3400,
+  "elev_max": 4800,
+  "temp0": 6,
+  "precip": {
+   "coast": 150,
+   "min": 50,
+   "decay_km": 3
+  },
+  "erode": 0.2,
+  "force_biome": null,
+  "difficulty": 5,
+  "cliff": 0.6,
+  "smooth": 0.5,
+  "lat": -22,
+  "regime": "trade",
+  "month": 7,
+  "wind_speed": 4.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "火山岩/盐沼",
+   "hazard": 0.9
+  },
+  "weather_hazards": [
+   "强风",
+   "干雷暴",
+   "寒夜"
+  ],
+  "season": "极端干旱",
+  "snowline_m": 5000,
+  "permafrost": false,
+  "soil": "盐土/火山土",
+  "hypoxia": "强",
+  "hydro": {
+   "flood": 0,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 0,
+   "food": 0,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "美洲狮",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.15
+ },
+ {
+  "id": 13,
+  "name": "格陵兰/巴芬岛",
+  "climate": "极地",
+  "shape": "glacier",
+  "elev_min": 0,
+  "elev_max": 1200,
+  "temp0": -12,
+  "precip": {
+   "coast": 350,
+   "min": 200,
+   "decay_km": 4
+  },
+  "erode": 0.4,
+  "force_biome": null,
+  "difficulty": 5,
+  "cliff": 0.35,
+  "smooth": 0.5,
+  "lat": 72,
+  "regime": "polar",
+  "month": 7,
+  "wind_speed": 5.0,
+  "local_wind": "katabatic",
+  "geo": {
+   "rock": "冰盖/基岩",
+   "hazard": 0.4
+  },
+  "weather_hazards": [
+   "暴风雪",
+   "极寒",
+   "极夜"
+  ],
+  "season": "极夜",
+  "snowline_m": 0,
+  "permafrost": true,
+  "soil": "冻土/冰碛",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 0,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 0,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "北极熊",
+    3,
+    "any"
+   ]
+  ],
+  "fauna_rate": 0.1
+ },
+ {
+  "id": 14,
+  "name": "喜马拉雅—喀喇昆仑",
+  "climate": "极高山",
+  "shape": "glacier",
+  "elev_min": 4500,
+  "elev_max": 7000,
+  "temp0": -3,
+  "precip": {
+   "coast": 700,
+   "min": 400,
+   "decay_km": 4
+  },
+  "erode": 0.7,
+  "force_biome": null,
+  "difficulty": 5,
+  "cliff": 1.0,
+  "smooth": 0.25,
+  "lat": 35,
+  "regime": "southasia",
+  "month": 7,
+  "wind_speed": 4.0,
+  "local_wind": "katabatic",
+  "geo": {
+   "rock": "破碎岩/冰川堆积",
+   "hazard": 1.3
+  },
+  "weather_hazards": [
+   "雪崩",
+   "暴风雪",
+   "冰崩"
+  ],
+  "season": "高寒",
+  "snowline_m": 5000,
+  "permafrost": true,
+  "soil": "冰碛/石质",
+  "hypoxia": "强",
+  "hydro": {
+   "flood": 0,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 0,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "雪豹",
+    3,
+    "night"
+   ],
+   [
+    "狼",
+    3,
+    "night"
+   ],
+   [
+    "棕熊",
+    3,
+    "day"
+   ],
+   [
+    "藏马熊",
+    3,
+    "day"
+   ]
+  ],
+  "fauna_rate": 0.3
+ },
+ {
+  "id": 15,
+  "name": "潘塔纳尔湿地",
+  "climate": "热带湿地",
+  "shape": "wetland",
+  "elev_min": 80,
+  "elev_max": 150,
+  "temp0": 25,
+  "precip": {
+   "coast": 1400,
+   "min": 1100,
+   "decay_km": 5
+  },
+  "erode": 0.1,
+  "force_biome": null,
+  "difficulty": 4,
+  "cliff": 0,
+  "smooth": 0.8,
+  "lat": -17,
+  "regime": "trade",
+  "month": 7,
+  "wind_speed": 3.0,
+  "local_wind": null,
+  "geo": {
+   "rock": "冲积层",
+   "hazard": 0.5
+  },
+  "weather_hazards": [
+   "暴雨",
+   "洪水",
+   "雷暴"
+  ],
+  "season": "干湿季",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "冲积土/沼泽土",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 3,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 3,
+   "food": 2,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "美洲豹",
+    3,
+    "any"
+   ],
+   [
+    "凯门鳄",
+    3,
+    "any"
+   ]
+  ],
+  "fauna_rate": 0.8
+ },
+ {
+  "id": 16,
+  "name": "峰牙-己榜/贝马拉哈",
+  "climate": "热带喀斯特",
+  "shape": "karst",
+  "elev_min": 50,
+  "elev_max": 900,
+  "temp0": 25,
+  "precip": {
+   "coast": 2200,
+   "min": 1500,
+   "decay_km": 4
+  },
+  "erode": 0.4,
+  "force_biome": null,
+  "difficulty": 4,
+  "cliff": 0.9,
+  "smooth": 0.45,
+  "lat": 17,
+  "regime": "seasia",
+  "month": 7,
+  "wind_speed": 3.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "石灰岩喀斯特",
+   "hazard": 1.1
+  },
+  "weather_hazards": [
+   "暴雨",
+   "洪水",
+   "雷暴"
+  ],
+  "season": "雨季",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "石灰土",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 3,
+   "food": 2,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "豹",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.3
+ },
+ {
+  "id": 17,
+  "name": "巴塔哥尼亚",
+  "climate": "温带荒漠草原",
+  "shape": "glacier",
+  "elev_min": 100,
+  "elev_max": 3000,
+  "temp0": 7,
+  "precip": {
+   "coast": 1200,
+   "min": 300,
+   "decay_km": 3
+  },
+  "erode": 0.6,
+  "force_biome": null,
+  "difficulty": 5,
+  "cliff": 0.95,
+  "smooth": 0.3,
+  "lat": -52,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 9.0,
+  "local_wind": "katabatic",
+  "geo": {
+   "rock": "花岗岩/冰川堆积",
+   "hazard": 0.7
+  },
+  "weather_hazards": [
+   "强风",
+   "暴雪",
+   "严寒"
+  ],
+  "season": "寒冷多风",
+  "snowline_m": 1800,
+  "permafrost": false,
+  "soil": "石质/灰壤",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 1,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 1,
+   "food": 1,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "美洲狮",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.2
+ },
+ {
+  "id": 18,
+  "name": "孙德尔本斯",
+  "climate": "红树林",
+  "shape": "wetland",
+  "elev_min": 0,
+  "elev_max": 10,
+  "temp0": 26,
+  "precip": {
+   "coast": 2000,
+   "min": 1700,
+   "decay_km": 5
+  },
+  "erode": 0.05,
+  "force_biome": 8,
+  "difficulty": 5,
+  "cliff": 0,
+  "smooth": 0.8,
+  "lat": 22,
+  "regime": "southasia",
+  "month": 7,
+  "wind_speed": 3.5,
+  "local_wind": null,
+  "geo": {
+   "rock": "三角洲淤泥",
+   "hazard": 0.7
+  },
+  "weather_hazards": [
+   "台风/气旋",
+   "暴雨",
+   "风暴潮"
+  ],
+  "season": "季风",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "淤泥",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 3,
+   "tide": "2–4m"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 1,
+   "food": 2,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "孟加拉虎",
+    3,
+    "any"
+   ],
+   [
+    "咸水鳄",
+    3,
+    "any"
+   ]
+  ],
+  "fauna_rate": 0.8
+ },
+ {
+  "id": 19,
+  "name": "撒哈拉沙海",
+  "climate": "极端热荒漠",
+  "shape": "dune",
+  "elev_min": 150,
+  "elev_max": 350,
+  "temp0": 29,
+  "precip": {
+   "coast": 50,
+   "min": 20,
+   "decay_km": 3
+  },
+  "erode": 0.05,
+  "force_biome": 5,
+  "difficulty": 5,
+  "cliff": 0.15,
+  "smooth": 0.6,
+  "lat": 23,
+  "regime": "trade",
+  "month": 7,
+  "wind_speed": 4.0,
+  "local_wind": null,
+  "geo": {
+   "rock": "沙丘",
+   "hazard": 0.5
+  },
+  "weather_hazards": [
+   "沙暴",
+   "高温",
+   "干热风"
+  ],
+  "season": "极端干旱",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "沙",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 0,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 0,
+   "food": 0,
+   "shelter": 0
+  },
+  "fauna": [],
+  "fauna_rate": 0.05
+ },
+ {
+  "id": 20,
+  "name": "冰岛高地",
+  "climate": "亚北极苔原",
+  "shape": "plateau",
+  "elev_min": 300,
+  "elev_max": 1000,
+  "temp0": 5,
+  "precip": {
+   "coast": 1600,
+   "min": 1000,
+   "decay_km": 4
+  },
+  "erode": 0.2,
+  "force_biome": 1,
+  "difficulty": 4,
+  "cliff": 0.5,
+  "smooth": 0.5,
+  "lat": 65,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 6.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "玄武岩/熔岩",
+   "hazard": 0.9
+  },
+  "weather_hazards": [
+   "暴风雪",
+   "强风",
+   "暴雨"
+  ],
+  "season": "湿冷",
+  "snowline_m": 1200,
+  "permafrost": false,
+  "soil": "火山灰/熔岩",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 1,
+   "shelter": 2
+  },
+  "fauna": [],
+  "fauna_rate": 0.03
+ },
+ {
+  "id": 21,
+  "name": "苏格兰高地",
+  "climate": "温带泥炭沼泽",
+  "shape": "hill",
+  "elev_min": 0,
+  "elev_max": 900,
+  "temp0": 7,
+  "precip": {
+   "coast": 2000,
+   "min": 1200,
+   "decay_km": 4
+  },
+  "erode": 0.1,
+  "force_biome": 8,
+  "difficulty": 3,
+  "cliff": 0.3,
+  "smooth": 0.6,
+  "lat": 57,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 6.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "泥炭/变质岩",
+   "hazard": 0.6
+  },
+  "weather_hazards": [
+   "暴雨",
+   "强风",
+   "浓雾"
+  ],
+  "season": "湿冷",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "泥炭",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 1,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 0,
+   "shelter": 1
+  },
+  "fauna": [],
+  "fauna_rate": 0.1
+ },
+ {
+  "id": 22,
+  "name": "横断山干热河谷",
+  "climate": "干热河谷",
+  "shape": "canyon",
+  "elev_min": 600,
+  "elev_max": 4600,
+  "temp0": 22,
+  "precip": {
+   "coast": 700,
+   "min": 500,
+   "decay_km": 4
+  },
+  "erode": 0.5,
+  "force_biome": null,
+  "difficulty": 4,
+  "cliff": 1.0,
+  "smooth": 0.35,
+  "lat": 28,
+  "regime": "seasia",
+  "month": 7,
+  "wind_speed": 3.0,
+  "local_wind": "foehn",
+  "geo": {
+   "rock": "破碎变质岩",
+   "hazard": 1.4
+  },
+  "weather_hazards": [
+   "暴雨",
+   "雷暴",
+   "焚风",
+   "山洪"
+  ],
+  "season": "干暖·雨季暴涨",
+  "snowline_m": 4500,
+  "permafrost": false,
+  "soil": "燥红土/石质",
+  "hypoxia": "轻",
+  "hydro": {
+   "flood": 3,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 1,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "亚洲黑熊",
+    3,
+    "day"
+   ],
+   [
+    "狼",
+    3,
+    "night"
+   ],
+   [
+    "豹",
+    3,
+    "night"
+   ],
+   [
+    "藏马熊",
+    3,
+    "day"
+   ]
+  ],
+  "fauna_rate": 0.45
+ },
+ {
+  "id": 23,
+  "name": "法罗群岛",
+  "climate": "温带海洋海崖",
+  "shape": "cliff",
+  "elev_min": 0,
+  "elev_max": 700,
+  "temp0": 6,
+  "precip": {
+   "coast": 1400,
+   "min": 1200,
+   "decay_km": 4
+  },
+  "erode": 0.2,
+  "force_biome": 4,
+  "difficulty": 4,
+  "cliff": 0.95,
+  "smooth": 0.4,
+  "lat": 62,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 8.0,
+  "local_wind": "sea",
+  "geo": {
+   "rock": "玄武岩",
+   "hazard": 0.5
+  },
+  "weather_hazards": [
+   "强风",
+   "暴雨",
+   "浓雾"
+  ],
+  "season": "湿冷多风",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "草甸土/火山土",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 1,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 1,
+   "food": 2,
+   "shelter": 1
+  },
+  "fauna": [],
+  "fauna_rate": 0.02
+ },
+ {
+  "id": 24,
+  "name": "塞伦盖蒂",
+  "climate": "热带稀树草原",
+  "shape": "plain",
+  "elev_min": 1100,
+  "elev_max": 1800,
+  "temp0": 22,
+  "precip": {
+   "coast": 900,
+   "min": 700,
+   "decay_km": 4
+  },
+  "erode": 0.1,
+  "force_biome": null,
+  "difficulty": 4,
+  "cliff": 0.1,
+  "smooth": 0.7,
+  "lat": -2,
+  "regime": "trade",
+  "month": 7,
+  "wind_speed": 3.5,
+  "local_wind": null,
+  "geo": {
+   "rock": "火山灰/平原土",
+   "hazard": 0.5
+  },
+  "weather_hazards": [
+   "暴雨",
+   "干旱",
+   "高温"
+  ],
+  "season": "干湿季",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "红土/火山灰",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 1,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 2,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "狮",
+    3,
+    "any"
+   ],
+   [
+    "鬣狗",
+    3,
+    "night"
+   ],
+   [
+    "豹",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 1.2
+ },
+ {
+  "id": 25,
+  "name": "呼伦贝尔",
+  "climate": "温带草原",
+  "shape": "plain",
+  "elev_min": 500,
+  "elev_max": 900,
+  "temp0": 0,
+  "precip": {
+   "coast": 350,
+   "min": 250,
+   "decay_km": 4
+  },
+  "erode": 0.05,
+  "force_biome": null,
+  "difficulty": 3,
+  "cliff": 0.05,
+  "smooth": 0.8,
+  "lat": 49,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 4.0,
+  "local_wind": null,
+  "geo": {
+   "rock": "草原沙土",
+   "hazard": 0.4
+  },
+  "weather_hazards": [
+   "暴风雪",
+   "寒潮",
+   "雷暴",
+   "干旱"
+  ],
+  "season": "冬极寒",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "黑钙土/沙土",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 1,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 2,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "狼",
+    3,
+    "night"
+   ],
+   [
+    "棕熊",
+    3,
+    "day"
+   ]
+  ],
+  "fauna_rate": 0.3
+ },
+ {
+  "id": 26,
+  "name": "西伯利亚泰加林",
+  "climate": "亚寒带针叶林",
+  "shape": "plain",
+  "elev_min": 100,
+  "elev_max": 400,
+  "temp0": -6,
+  "precip": {
+   "coast": 450,
+   "min": 350,
+   "decay_km": 4
+  },
+  "erode": 0.1,
+  "force_biome": null,
+  "difficulty": 5,
+  "cliff": 0.1,
+  "smooth": 0.7,
+  "lat": 60,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 3.5,
+  "local_wind": null,
+  "geo": {
+   "rock": "冻土/泥炭",
+   "hazard": 0.6
+  },
+  "weather_hazards": [
+   "极寒",
+   "暴雪",
+   "春融洪水"
+  ],
+  "season": "冬极寒",
+  "snowline_m": null,
+  "permafrost": true,
+  "soil": "冻土/泥炭",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 1,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 2,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "棕熊",
+    3,
+    "day"
+   ],
+   [
+    "狼",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.45
+ },
+ {
+  "id": 27,
+  "name": "地中海灌丛",
+  "climate": "地中海",
+  "shape": "hill",
+  "elev_min": 0,
+  "elev_max": 1500,
+  "temp0": 18,
+  "precip": {
+   "coast": 600,
+   "min": 400,
+   "decay_km": 4
+  },
+  "erode": 0.3,
+  "force_biome": 10,
+  "difficulty": 3,
+  "cliff": 0.6,
+  "smooth": 0.45,
+  "lat": 38,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 3.5,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "石灰岩",
+   "hazard": 0.9
+  },
+  "weather_hazards": [
+   "夏旱/野火",
+   "冬季暴雨",
+   "强风"
+  ],
+  "season": "夏干冬雨",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "石灰土/红土",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 1,
+   "food": 2,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "狼",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.15
+ },
+ {
+  "id": 28,
+  "name": "黄土高原",
+  "climate": "温带半干旱",
+  "shape": "plateau",
+  "elev_min": 800,
+  "elev_max": 1800,
+  "temp0": 10,
+  "precip": {
+   "coast": 500,
+   "min": 400,
+   "decay_km": 4
+  },
+  "erode": 0.5,
+  "force_biome": null,
+  "difficulty": 3,
+  "cliff": 0.6,
+  "smooth": 0.4,
+  "lat": 37,
+  "regime": "eastasia",
+  "month": 7,
+  "wind_speed": 3.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "黄土",
+   "hazard": 1.4
+  },
+  "weather_hazards": [
+   "暴雨",
+   "干旱",
+   "沙尘暴"
+  ],
+  "season": "夏雨集中",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "黄土",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 1,
+   "road": 1,
+   "signal": 1
+  },
+  "resources": {
+   "water": 2,
+   "food": 1,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "狼",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.12
+ },
+ {
+  "id": 29,
+  "name": "丹霞/红层",
+  "climate": "亚热带湿润",
+  "shape": "hill",
+  "elev_min": 100,
+  "elev_max": 900,
+  "temp0": 19,
+  "precip": {
+   "coast": 1700,
+   "min": 1400,
+   "decay_km": 4
+  },
+  "erode": 0.4,
+  "force_biome": null,
+  "difficulty": 2,
+  "cliff": 0.9,
+  "smooth": 0.45,
+  "lat": 25,
+  "regime": "eastasia",
+  "month": 7,
+  "wind_speed": 2.5,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "红色砂岩",
+   "hazard": 1.0
+  },
+  "weather_hazards": [
+   "暴雨",
+   "雷暴",
+   "高温"
+  ],
+  "season": "亚热带",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "红壤",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 2,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "豹",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.1
+ },
+ {
+  "id": 30,
+  "name": "敦煌戈壁/雅丹",
+  "climate": "温带极旱",
+  "shape": "dune",
+  "elev_min": 700,
+  "elev_max": 1100,
+  "temp0": 10,
+  "precip": {
+   "coast": 60,
+   "min": 30,
+   "decay_km": 3
+  },
+  "erode": 0.05,
+  "force_biome": 5,
+  "difficulty": 5,
+  "cliff": 0.4,
+  "smooth": 0.6,
+  "lat": 40,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 4.0,
+  "local_wind": null,
+  "geo": {
+   "rock": "砾石/雅丹",
+   "hazard": 0.5
+  },
+  "weather_hazards": [
+   "沙暴",
+   "高温",
+   "强风"
+  ],
+  "season": "极端干旱",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "砾石/盐碱",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 0,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 0,
+   "food": 0,
+   "shelter": 0
+  },
+  "fauna": [
+   [
+    "狼",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.04
+ },
+ {
+  "id": 31,
+  "name": "马尔代夫/南海环礁",
+  "climate": "热带海洋",
+  "shape": "atoll",
+  "elev_min": 0,
+  "elev_max": 3,
+  "temp0": 27,
+  "precip": {
+   "coast": 2200,
+   "min": 1900,
+   "decay_km": 5
+  },
+  "erode": 0.01,
+  "force_biome": 6,
+  "difficulty": 3,
+  "cliff": 0,
+  "smooth": 0.7,
+  "lat": 3,
+  "regime": "southasia",
+  "month": 7,
+  "wind_speed": 4.0,
+  "local_wind": "sea",
+  "geo": {
+   "rock": "珊瑚砂",
+   "hazard": 0.3
+  },
+  "weather_hazards": [
+   "台风",
+   "暴雨"
+  ],
+  "season": "热带季风",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "珊瑚砂",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "1–2m"
+  },
+  "infra": {
+   "settlement": 1,
+   "road": 0,
+   "signal": 1
+  },
+  "resources": {
+   "water": 1,
+   "food": 2,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "鲨鱼",
+    3,
+    "any"
+   ]
+  ],
+  "fauna_rate": 0.03
+ },
+ {
+  "id": 32,
+  "name": "科罗拉多大峡谷",
+  "climate": "半干旱",
+  "shape": "canyon",
+  "elev_min": 700,
+  "elev_max": 2500,
+  "temp0": 15,
+  "precip": {
+   "coast": 300,
+   "min": 200,
+   "decay_km": 4
+  },
+  "erode": 0.4,
+  "force_biome": null,
+  "difficulty": 4,
+  "cliff": 0.95,
+  "smooth": 0.35,
+  "lat": 36,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 4.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "砂岩/页岩",
+   "hazard": 1.0
+  },
+  "weather_hazards": [
+   "雷暴",
+   "山洪",
+   "高温"
+  ],
+  "season": "干旱",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "砂岩/石质",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 2,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 1,
+   "food": 1,
+   "shelter": 2
+  },
+  "fauna": [
+   [
+    "美洲狮",
+    3,
+    "night"
+   ],
+   [
+    "黑熊",
+    3,
+    "day"
+   ]
+  ],
+  "fauna_rate": 0.25
+ },
+ {
+  "id": 33,
+  "name": "帕拉莫/若尔盖",
+  "climate": "高寒草甸",
+  "shape": "plateau",
+  "elev_min": 3000,
+  "elev_max": 4300,
+  "temp0": 5,
+  "precip": {
+   "coast": 900,
+   "min": 700,
+   "decay_km": 4
+  },
+  "erode": 0.1,
+  "force_biome": 9,
+  "difficulty": 4,
+  "cliff": 0.2,
+  "smooth": 0.55,
+  "lat": 34,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 4.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "火山土/泥炭",
+   "hazard": 0.7
+  },
+  "weather_hazards": [
+   "雷暴",
+   "冰雹",
+   "暴雪",
+   "失温"
+  ],
+  "season": "高寒",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "泥炭/高山草甸土",
+  "hypoxia": "强",
+  "hydro": {
+   "flood": 1,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 2,
+   "food": 1,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "美洲狮",
+    3,
+    "night"
+   ],
+   [
+    "藏马熊",
+    3,
+    "day"
+   ]
+  ],
+  "fauna_rate": 0.1
+ },
+ {
+  "id": 34,
+  "name": "塔克拉玛干绿洲",
+  "climate": "温带极旱",
+  "shape": "dune",
+  "elev_min": 900,
+  "elev_max": 1300,
+  "temp0": 11,
+  "precip": {
+   "coast": 60,
+   "min": 30,
+   "decay_km": 3
+  },
+  "erode": 0.05,
+  "force_biome": 5,
+  "difficulty": 4,
+  "cliff": 0,
+  "smooth": 0.65,
+  "lat": 39,
+  "regime": "westerly",
+  "month": 7,
+  "wind_speed": 4.0,
+  "local_wind": null,
+  "geo": {
+   "rock": "沙丘",
+   "hazard": 0.3
+  },
+  "weather_hazards": [
+   "沙暴",
+   "高温",
+   "干旱"
+  ],
+  "season": "极端干旱",
+  "snowline_m": null,
+  "permafrost": false,
+  "soil": "沙/盐碱",
+  "hypoxia": "无",
+  "hydro": {
+   "flood": 0,
+   "tide": "无"
+  },
+  "infra": {
+   "settlement": 1,
+   "road": 1,
+   "signal": 1
+  },
+  "resources": {
+   "water": 2,
+   "food": 2,
+   "shelter": 1
+  },
+  "fauna": [
+   [
+    "狼",
+    3,
+    "night"
+   ]
+  ],
+  "fauna_rate": 0.03
+ },
+ {
+  "id": 35,
+  "name": "夏威夷火山岛",
+  "climate": "热带海洋",
+  "shape": "volcano",
+  "elev_min": 0,
+  "elev_max": 4000,
+  "temp0": 24,
+  "precip": {
+   "coast": 2500,
+   "min": 600,
+   "decay_km": 3
+  },
+  "erode": 0.5,
+  "force_biome": null,
+  "difficulty": 4,
+  "cliff": 0.7,
+  "smooth": 0.35,
+  "lat": 20,
+  "regime": "trade",
+  "month": 7,
+  "wind_speed": 6.0,
+  "local_wind": "valley",
+  "geo": {
+   "rock": "玄武岩熔岩",
+   "hazard": 0.9
+  },
+  "weather_hazards": [
+   "台风",
+   "暴雨",
+   "火山气体"
+  ],
+  "season": "热带信风",
+  "snowline_m": 4200,
+  "permafrost": false,
+  "soil": "火山土",
+  "hypoxia": "轻",
+  "hydro": {
+   "flood": 2,
+   "tide": "1–2m"
+  },
+  "infra": {
+   "settlement": 0,
+   "road": 0,
+   "signal": 0
+  },
+  "resources": {
+   "water": 3,
+   "food": 2,
+   "shelter": 2
+  },
+  "fauna": [],
+  "fauna_rate": 0.15
+ }
+]

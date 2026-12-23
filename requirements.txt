@@ -1,0 +1,6 @@
+numpy
+pillow
+flask
+paho-mqtt
+requests
+scipy

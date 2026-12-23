@@ -1,0 +1,54 @@
+{
+  "schema": "ran_survive.actions.v1",
+  "description": "Shared action parameters for ran_survive_hot.vrm and ran_survive_cold.vrm (VRM 1.0). Display/rendering is handled elsewhere.",
+  "vrmVersion": "1.0",
+  "models": [
+    "ran_survive_hot.vrm",
+    "ran_survive_cold.vrm"
+  ],
+  "modelSupport": {
+    "humanoid": true,
+    "expressions": {
+      "neutral": true,
+      "sad": true
+    },
+    "blink": true
+  },
+  "actions": {
+    "walkInPlace": {
+      "enabled": true,
+      "stepFrequency": 0.80,
+      "stepLength": 0.36,
+      "legLift": 0.58,
+      "armSwing": 0.45,
+      "bob": 0.03,
+      "eyeAmplitude": 0.65,
+      "eyeSensitivity": 11.00
+    },
+    "greet": {
+      "enabled": true,
+      "label": "打招呼"
+    },
+    "gazeFollow": {
+      "enabled": true,
+      "followMouse": false,
+      "headTurnAmplitude": 0.33,
+      "eyeAmplitude": 0.65,
+      "eyeSensitivity": 11.00
+    }
+  },
+  "blink": true,
+  "expressions": {
+    "keep": [
+      "neutral",
+      "sad"
+    ],
+    "default": "neutral"
+  },
+  "speech": {
+    "modes": [
+      "sayOneSentence",
+      "silent"
+    ]
+  }
+}

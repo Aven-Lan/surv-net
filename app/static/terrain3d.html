@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SURV-NET · 3D 地形</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#0b1220;
+            font-family:-apple-system,"PingFang SC",sans-serif}
+  #hud{position:fixed;left:16px;top:14px;color:#cfe0ff;font-size:13px;line-height:1.7;
+       pointer-events:none;text-shadow:0 1px 3px #000}
+  #hud b{font-size:16px;color:#fff}
+  #tip{position:fixed;right:16px;bottom:14px;color:#8fa6c8;font-size:12px}
+</style>
+</head>
+<body>
+<div id="hud"><b id="t1">SURV-NET · 3D 地形</b><br><span id="t2"></span><br>拖动旋转 · 滚轮缩放 · 右键平移</div>
+<div id="tip">10 km × 10 km · 384×384 · three.js</div>
+<script src="earth.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function(){
+  var T = window.TERRAIN;
+  if (!T) { document.body.innerHTML = '<p style="color:#fff;padding:20px">没有找到 earth.js</p>'; return; }
+  var N = T.size, H = T.height, R = T.river_mask, L = T.lake_mask;
+  var META = T.meta, BIOME = T.biome, BCOL = T.biome_colors, SEA = T.sea_mask;
+  var CELL = META.cell_m, MIN_H = META.elev_min;
+  var S = 1, VEX = 1.4;
+
+  document.getElementById('t1').textContent = 'SURV-NET · ' + (META.preset_name || '3D 地形');
+  document.getElementById('t2').textContent = (META.climate || '') + ' · seed ' + (META.seed || '');
+  var scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x0b1220);
+  scene.fog = new THREE.Fog(0x0b1220, N * 1.2, N * 2.8);
+
+  var camera = new THREE.PerspectiveCamera(45, innerWidth / innerHeight, 0.5, 6000);
+  camera.position.set(-N * 0.75, N * 0.65, N * 0.85);
+
+  var renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  renderer.setSize(innerWidth, innerHeight);
+  document.body.appendChild(renderer.domElement);
+
+  var controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.06;
+  controls.target.set(0, N * 0.10, 0);
+  controls.maxPolarAngle = Math.PI * 0.49;
+  controls.minDistance = N * 0.25;
+  controls.maxDistance = N * 2.2;
+  controls.update();
+
+  scene.add(new THREE.HemisphereLight(0xa8c8ff, 0x1a2030, 0.9));
+  var sun = new THREE.DirectionalLight(0xfff2d8, 1.0);
+  sun.position.set(-N * 0.6, N * 1.2, N * 0.4);
+  scene.add(sun);
+  var fill = new THREE.DirectionalLight(0x6f8fff, 0.35);
+  fill.position.set(N * 0.8, N * 0.5, -N * 0.6);
+  scene.add(fill);
+
+  var pos = new Float32Array(N * N * 3);
+  var col = new Float32Array(N * N * 3);
+  var idx = [];
+
+  for (var iy = 0; iy < N; iy++){
+    for (var ix = 0; ix < N; ix++){
+      var i = iy * N + ix;
+      var h = H[i];
+      pos[i*3]     = (ix - N / 2) * S;
+      pos[i*3 + 1] = (h - MIN_H) / CELL * VEX;
+      pos[i*3 + 2] = (iy - N / 2) * S;
+      var c;
+      if (SEA && SEA[i]) c = [30, 80, 150];
+      else if (L[i]) c = [30, 70, 150];
+      else if (R[i]) c = [40, 130, 230];
+      else c = BCOL[BIOME[i]];
+      col[i*3]     = c[0] / 255;
+      col[i*3 + 1] = c[1] / 255;
+      col[i*3 + 2] = c[2] / 255;
+    }
+  }
+  for (var jy = 0; jy < N - 1; jy++){
+    for (var jx = 0; jx < N - 1; jx++){
+      var a2 = jy * N + jx, b2 = a2 + 1, c2 = a2 + N, d2 = c2 + 1;
+      idx.push(a2, c2, b2, b2, c2, d2);
+    }
+  }
+  var geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+  geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
+  geo.setIndex(idx);
+  geo.computeVertexNormals();
+
+  var mat = new THREE.MeshStandardMaterial({
+    vertexColors: true, roughness: 0.95, metalness: 0.0, side: THREE.DoubleSide
+  });
+  scene.add(new THREE.Mesh(geo, mat));
+
+  window.addEventListener('resize', function(){
+    camera.aspect = innerWidth / innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(innerWidth, innerHeight);
+  });
+
+  function animate(){
+    requestAnimationFrame(animate);
+    controls.update();
+    renderer.render(scene, camera);
+  }
+  animate();
+})();
+</script>
+</body>
+</html>

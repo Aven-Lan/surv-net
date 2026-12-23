@@ -1,0 +1,9 @@
+{
+  "tb_host": "mqtt.thingsboard.cloud",
+  "tb_http": "https://thingsboard.cloud",
+  "uav": "在 ThingsBoard 复制 uav-01 的 Access Token",
+  "wearable": "复制 wearable-01 的 Access Token",
+  "env": "复制 env-01 的 Access Token",
+  "tb_username": "你的 ThingsBoard 登录邮箱",
+  "tb_password": "你的 ThingsBoard 密码"
+}

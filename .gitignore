@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+devices/tokens.json
+devices/tokens.old.json
+devices/tokens.new.json
+data/runtime_history.sqlite3*
+backups/
+docker-compose.override.yml
